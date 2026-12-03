@@ -86,4 +86,4 @@ while (total < 300000) {
     months++;
 }
 
-console.log(`${months}개월째에 누적 ${total}원으로 30만 원 이상이 됩니다.`);
+console.log(`${months}개월째에 누적 ${total}원으로 30만원 이상이 됩니다.`);
